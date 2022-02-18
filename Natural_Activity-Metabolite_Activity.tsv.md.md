@@ -26,12 +26,12 @@ d. Natural_Activity_dictionary.tsv
 6 <- c. Metabolite_ActivityCateFunc_TargetSp_Ref.py
 7 <- d. Protegeで編集
 
+---
+- SPARQLで取得（＊）
+- 以下のSPARQL Endpointで取得
+- https://knowledge.brc.riken.jp/sparql
 
-##########
-# SPARQLで取得（＊）
-# 以下のSPARQL Endpointで取得
-# https://knowledge.brc.riken.jp/sparql
-
+```
 CONSTRUCT {
 ?ba <http://www.w3.org/2000/01/rdf-schema#label> ?label. 
 ?ba <http://knapsack/property/sp2> ?species. 
@@ -45,15 +45,15 @@ where {
     ?ba <http://www.w3.org/2000/01/rdf-schema#label> ?label.  
     }
 }
+```
 
-# graph <http://metadb.riken.jp/db/knapsackRDF>
-## Species_Activity_References_fromNatural_Activity_main_02.ttl
-## Activity_Species_fromNatural_Activity_act_list.ttl
-## References_title_fromNatural_Activity_main.ttl
+* graph <http://metadb.riken.jp/db/knapsackRDF>
+   * Species_Activity_References_fromNatural_Activity_main_02.ttl
+   * Activity_Species_fromNatural_Activity_act_list.ttl
+   * References_title_fromNatural_Activity_main.ttl
 
-# graph <http://metadb.riken.jp/db/biologicalActivity>
-## BA_1_2_8plusMetaboliteA03.ttl
-##########
-
+* graph <http://metadb.riken.jp/db/biologicalActivity>
+   * BA_1_2_8plusMetaboliteA03.ttl
+---
 
 
